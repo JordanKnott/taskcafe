@@ -17,9 +17,9 @@ user = 'taskcafe'
 password = 'taskcafe_test'
 
 [smtp]
-username = 'taskcafe@example.com'
-password = ''
-from = 'no-reply@taskcafe.com'
+username = 'notification@hewtech.ph'
+password = 'hewHPE!1144'
+from = 'notification@hewtech.ph'
 host = 'localhost'
 port = 11500
 skip_verify = false
